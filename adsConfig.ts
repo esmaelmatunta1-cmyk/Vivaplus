@@ -41,7 +41,7 @@ export function getAdsConfig(): VivaAdsConfig {
     publisherId: 'ca-app-pub-2366570342451777',
     admobAppId: readEnv('VITE_ADMOB_APP_ID') || 'ca-app-pub-2366570342451777~9769948612',
     admobInterstitialId: readEnv('VITE_ADMOB_INTERSTITIAL_ID') || 'ca-app-pub-2366570342451777/8672489367',
-    admobBannerId: readEnv('VITE_ADMOB_BANNER_ID') || '',
+    admobBannerId: readEnv('VITE_ADMOB_BANNER_ID') || 'ca-app-pub-2366570342451777/6998434717',
     adsenseClient: readEnv('VITE_ADSENSE_CLIENT') || '',
     adsenseBannerSlot: readEnv('VITE_ADSENSE_BANNER_SLOT') || '',
   };
