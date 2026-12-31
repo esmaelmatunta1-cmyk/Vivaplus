@@ -4,4 +4,5 @@
     <string name="title_activity_main">VIVA+</string>
     <string name="package_name">com.esmaelmatunta.vivaplus.app</string>
     <string name="custom_url_scheme">com.esmaelmatunta.vivaplus.app</string>
+<string name="admob_app_id">ca-app-pub-2366570342451777~9769948612</string>
 </resources>
