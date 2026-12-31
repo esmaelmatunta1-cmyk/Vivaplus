@@ -24,7 +24,7 @@ export function AdBanner({ hidden = false }: AdBannerProps) {
           adSize: BannerAdSize.ADAPTIVE_BANNER,
           position: BannerAdPosition.BOTTOM_CENTER,
           margin: 56,
-          isTesting: true,
+          isTesting: false,
         });
       } catch (e) {
         console.warn('AdMob banner', e);
