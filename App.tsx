@@ -886,7 +886,8 @@ export default function App() {
       />
     
 
-      <Toast toast={toast} /><VisitCounter />
+      <Toast toast={toast}
+        <VisitCounter />
     </div>
   );
 }
