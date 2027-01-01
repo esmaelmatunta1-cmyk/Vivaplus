@@ -27,7 +27,7 @@ export function AdBanner({ hidden = false }: AdBannerProps) {
           isTesting: false,
         });
       } catch (e) {
-        console.warn('AdMob banner', e);
+        console.warn('Banner do AdMob', e);
       }
     })();
     return () => { cancelled = true; };
