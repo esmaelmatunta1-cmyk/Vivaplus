@@ -884,8 +884,10 @@ export default function App() {
         onEnterGuest={handleEnterGuest}
         onOpenAbout={() => navigate('sobre')}
       />
+    
 
       <Toast toast={toast} />
     </div>
   );
 }
+<VisitCounter />
